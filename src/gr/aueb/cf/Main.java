@@ -7,11 +7,12 @@ public class Main {
         int b = 10;
         int sum = 0;
 
-
+        sum = addition(a, b);
         System.out.println(sum);
     }
 
-    public static int sum(int a, int b) {
-        a + b;
+    public static int addition(int a, int b) {
+        int result = a + b;
+        return result;
     }
 }
