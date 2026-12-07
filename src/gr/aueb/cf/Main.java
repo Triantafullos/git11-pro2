@@ -12,7 +12,10 @@ public class Main {
     }
 
     public static int addition(int a, int b) {
-        int result = a + b;
-        return result;
+        return a + b;
+    }
+
+    public static int subtraction(int a, int b) {
+        return a - b;
     }
 }
