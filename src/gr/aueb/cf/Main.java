@@ -9,6 +9,9 @@ public class Main {
 
         sum = addition(a, b);
         System.out.println(sum);
+
+        sum = subtraction(a, b);
+        System.out.println(sum);
     }
 
     public static int addition(int a, int b) {
