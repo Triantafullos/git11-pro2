@@ -1,4 +1,4 @@
-package gr.aueb.cf;
+package gr.aueb.cf.ch2;
 
 public class Main {
 
@@ -8,6 +8,9 @@ public class Main {
         int sum = 0;
 
         sum = addition(a, b);
+        System.out.println(sum);
+
+        sum = subtraction(a, b);
         System.out.println(sum);
     }
 
